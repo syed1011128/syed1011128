@@ -26,7 +26,7 @@ class Developer:
     languages = ["English", "Bangla"]
     focus     = ["Full-stack web", "AI/ML integration", "Embedded & IoT"]
     stack     = ["Python", "FastAPI", "OpenCV", "YOLO", "Arduino C++"]
-    building  = "Non-invasive cardiovascular monitoring wearable"
+    building  = "Non-invasive cardiovascular monitoring wearable Device"
     learning  = "Artificial Intelligence & Machine Learning Engineering"
     open_to   = ["Collaboration", "Internships", "Research"]
 
